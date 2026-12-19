@@ -1,0 +1,9 @@
+{
+  "name": "eduracer-study-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bilingual study notes, practice questions, local progress and credit-weighted grade points.",
+  "license": "MIT",
+  "main": "study.js",
+  "scripts": { "test": "node --test" }
+}
